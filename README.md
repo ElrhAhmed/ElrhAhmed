@@ -52,6 +52,8 @@ I work across one connected question: **can we prove that the right identity shi
 
 </div>
 
+![GitHub Stats Card](https://ghstats.dev/api/card?username=ElrhAhmed&theme=midnight&custom_title=stats)
+
 ## Connect
 
 <div align="center">
