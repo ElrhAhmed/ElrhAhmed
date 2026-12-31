@@ -51,8 +51,7 @@ I work across one connected question: **can we prove that the right identity shi
 `verify identity` &nbsp;→&nbsp; `minimize privilege` &nbsp;→&nbsp; `embed controls` &nbsp;→&nbsp; `observe before deciding`
 
 </div>
-
-![GitHub Stats Card](https://ghstats.dev/api/card?username=ElrhAhmed&theme=midnight&custom_title=stats)
+<img src="https://ghstats.dev/api/card?username=ElrhAhmed&theme=midnight&custom_title=stats&size=compact" alt="GitHub Stats Card" />
 
 ## Connect
 
